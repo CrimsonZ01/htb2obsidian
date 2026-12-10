@@ -36,8 +36,8 @@ Al copiar desde el navegador, el portapapeles guarda la selección en **HTML** y
 HTB Academy, en cambio, pone delante del `<code>` unos espacios y la etiqueta del lenguaje que ves en la esquina del bloque:
 
 ```html
-<pre class="language-shell-session shiki ...">        <span class="float-end ...">shell-session</span>
-<code><span class="line">user@htb[/htb]$ nmap ...</span>...</code></pre>
+<pre class="language-csharp shiki ...">        <span class="float-end ...">csharp</span>
+<code><span class="line">lpBaseAddress = VirtualAllocEx(</span>...</code></pre>
 ```
 
 Obsidian ya no lo ve como un bloque de código: la etiqueta acaba en un bloque aparte que solo dice `csharp`, y el código se convierte en código en línea, todo en una sola línea y sin sangrías:
