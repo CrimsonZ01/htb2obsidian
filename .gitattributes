@@ -1,0 +1,10 @@
+# Line endings are part of what these scripts must get exactly right.
+* text=auto
+
+*.ps1  text eol=crlf
+*.cmd  text eol=crlf
+*.sh   text eol=lf
+linux/htb2obsidian text eol=lf
+
+# Test fixtures are compared byte for byte: never touch them.
+tests/fixtures/* -text
